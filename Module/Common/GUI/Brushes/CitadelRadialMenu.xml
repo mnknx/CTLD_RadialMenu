@@ -1,0 +1,178 @@
+<Brushes>
+  <Brush Name="CRM.Wheel.Title" Font="Galahad" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#F2E6C8FF" FontSize="32" TextGlowColor="#00000000" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.3" TextShadowColor="#000000FF" TextShadowOffset="1" />
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Wheel.Label" Font="FiraSansExtraCondensed-Medium" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#FFFFFFFF" FontSize="16" TextGlowColor="#00000000" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.45" TextShadowColor="#000000FF" TextShadowOffset="1" />
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Wheel.Hover" Font="FiraSansExtraCondensed-Medium" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#FFFFFFFF" FontSize="26" TextGlowColor="#00000000" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.35" TextShadowColor="#000000FF" TextShadowOffset="1" />
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Wheel.Help" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#E6DECCFF" FontSize="17" TextGlowColor="#00000000" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.3" TextShadowColor="#000000FF" TextShadowOffset="1" />
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Text" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#E8DFCCFF" FontSize="19" TextGlowColor="#00000000" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#00000000" TextOutlineAmount="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Text.Dim" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#B5AC98FF" FontSize="16" TextGlowColor="#00000000" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#00000000" TextOutlineAmount="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Text.Center" Font="FiraSansExtraCondensed-Medium" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#F2E6C8FF" FontSize="19" TextGlowColor="#00000000" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#00000000" TextOutlineAmount="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Text.Header" Font="Galahad" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#CDA860FF" FontSize="24" TextGlowColor="#00000000" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#00000000" TextOutlineAmount="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Text.Title" Font="Galahad" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#F2E6C8FF" FontSize="32" TextGlowColor="#00000000" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#00000000" TextOutlineAmount="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Text.Status" Font="FiraSansExtraCondensed-Medium" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#CDA860FF" FontSize="18" TextGlowColor="#00000000" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#00000000" TextOutlineAmount="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Text.Capture" Font="Galahad" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#F2E6C8FF" FontSize="30" TextGlowColor="#00000000" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.2" />
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Button">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#2A2522FF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#2A2522FF" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Color="#3F3630FF" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" Color="#1C1816FF" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#6E2420FF" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" Color="#1C1918AA" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Button.Accent">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#7A5C28FF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#7A5C28FF" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Color="#9C7634FF" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" Color="#5A441EFF" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#9C7634FF" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" Color="#3A3020AA" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Cell">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#221E1BFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#221E1BFF" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Color="#3A322CFF" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" Color="#17140FFF" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#8A2A24FF" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" Color="#221E1B88" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Button.Text" Font="FiraSansExtraCondensed-Medium" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#E8DFCCFF" FontSize="17" TextGlowColor="#00000000" TextOutlineColor="#00000000" TextOutlineAmount="0" />
+      <Style Name="Hovered" FontColor="#FFFFFFFF" />
+      <Style Name="Pressed" FontColor="#CFC6B2FF" />
+      <Style Name="Selected" FontColor="#FFFFFFFF" />
+      <Style Name="Disabled" FontColor="#8A8274FF" />
+    </Styles>
+  </Brush>
+  <Brush Name="CRM.Input" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#00000000" />
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#FFF4DEFF" FontSize="19" TextGlowColor="#00000000" TextOutlineColor="#00000000" TextOutlineAmount="0">
+        <BrushLayer Name="Default" Color="#00000000" />
+      </Style>
+      <Style Name="Hovered" FontColor="#FFFFFFFF">
+        <BrushLayer Name="Default" Color="#FFFFFF0C" />
+      </Style>
+      <Style Name="Pressed" FontColor="#FFFFFFFF">
+        <BrushLayer Name="Default" Color="#FFFFFF0C" />
+      </Style>
+      <Style Name="Selected" FontColor="#FFFFFFFF">
+        <BrushLayer Name="Default" Color="#FFFFFF14" />
+      </Style>
+      <Style Name="Disabled" FontColor="#8A8274FF">
+        <BrushLayer Name="Default" Color="#00000000" />
+      </Style>
+    </Styles>
+  </Brush>
+</Brushes>

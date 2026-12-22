@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base type="string">
+  <tags>
+    <tag language="Türkçe" />
+  </tags>
+  <strings>
+    <string id="crm_accent" text="Kenar rengi" />
+    <string id="crm_action" text="Eylem" />
+    <string id="crm_action_chat" text="Sohbet mesajı" />
+    <string id="crm_action_console" text="Konsol komutu" />
+    <string id="crm_action_function" text="Oyun işlevi" />
+    <string id="crm_action_keys" text="Tuşlara bas" />
+    <string id="crm_action_none" text="Hiçbir şey" />
+    <string id="crm_action_order" text="Birliklere emir" />
+    <string id="crm_action_wheel" text="Başka tekerlek aç" />
+    <string id="crm_active" text="CITADEL: Radial Menu aktif. {WHEELS}. {EDITOR} = düzenleyici." />
+    <string id="crm_add_step" text="Adım ekle" />
+    <string id="crm_alive" text="Yalnızca hayattayken" />
+    <string id="crm_all" text="Herkese" />
+    <string id="crm_always" text="Her zaman" />
+    <string id="crm_available" text="Kullanılabilir" />
+    <string id="crm_back" text="Geri" />
+    <string id="crm_cancel" text="Vazgeç" />
+    <string id="crm_capture_key" text="Tuşa bas (kombinasyon için Ctrl, Shift ya da Alt'ı basılı tut). Esc: vazgeç, Backspace: temizle" />
+    <string id="crm_capture_step" text="Bir tuşa ya da kombinasyona bas (Ctrl, Shift, Alt + tuş). Esc: vazgeç, Backspace: temizle" />
+    <string id="crm_channel" text="Gönder" />
+    <string id="crm_clear" text="Temizle" />
+    <string id="crm_clipboard_empty" text="Pano boş." />
+    <string id="crm_close" text="Kapat" />
+    <string id="crm_command" text="Komut" />
+    <string id="crm_conflict" text="{KEY} hem {A} hem {B} için kullanılıyor." />
+    <string id="crm_console_hint" text="Geliştirici konsolu komutu, örneğin campaign.add_gold_to_hero 1000. Hile komutları için hile modu açık olmalı." />
+    <string id="crm_console_unknown" text="Bilinmeyen konsol komutu: {NAME}" />
+    <string id="crm_copy" text="Kopyala" />
+    <string id="crm_default_icon" text="İkon rengi" />
+    <string id="crm_delay" text="Eylem gecikmesi" />
+    <string id="crm_delete" text="Sil" />
+    <string id="crm_dim" text="Ekranı karart" />
+    <string id="crm_editor" text="düzenleyici" />
+    <string id="crm_editor_key" text="Düzenleyici tuşu" />
+    <string id="crm_enabled" text="Açık" />
+    <string id="crm_export" text="Hepsini panoya kopyala" />
+    <string id="crm_exported" text="Bütün tekerlekler panoya kopyalandı. Metin olarak paylaşabilirsin." />
+    <string id="crm_fn_heal_mount" text="Atını iyileştir" />
+    <string id="crm_fn_heal_mount_hint" text="Tek oyunculu: atının canını doldurur." />
+    <string id="crm_fn_heal_self" text="Kendini iyileştir" />
+    <string id="crm_fn_heal_self_hint" text="Tek oyunculu: canını doldurur." />
+    <string id="crm_fn_heal_troops" text="Birliklerini iyileştir" />
+    <string id="crm_fn_heal_troops_hint" text="Tek oyunculu: senin taraftaki herkesin canını doldurur." />
+    <string id="crm_fn_show_info" text="Savaş bilgisi" />
+    <string id="crm_fn_show_info_hint" text="Her tarafta kaç asker kaldığını gösterir." />
+    <string id="crm_fn_slow_motion" text="Ağır çekim aç / kapat" />
+    <string id="crm_fn_slow_motion_hint" text="Tek oyunculu: savaşı üçte bir hıza düşürür, tekrar seçince normale döner." />
+    <string id="crm_function" text="İşlev" />
+    <string id="crm_help_hold" text="{KEY} bırak: seç   Sol tık: aç   Sağ tık: geri   {EDITOR}: düzenle" />
+    <string id="crm_help_toggle" text="Sol tık: seç   Sağ tık: geri   {KEY} / Esc: kapat   {EDITOR}: düzenle" />
+    <string id="crm_highlight" text="Vurgu rengi" />
+    <string id="crm_hold" text="Basılı tut" />
+    <string id="crm_icon" text="İkon" />
+    <string id="crm_icon_color" text="İkon rengi" />
+    <string id="crm_iconset_citadel" text="Citadel" />
+    <string id="crm_iconset_equipment" text="Ekipman" />
+    <string id="crm_iconset_formations" text="Düzenler" />
+    <string id="crm_iconset_general" text="Genel" />
+    <string id="crm_iconset_items" text="Eşyalar" />
+    <string id="crm_iconset_mission" text="Görev" />
+    <string id="crm_iconset_orders" text="Emirler" />
+    <string id="crm_iconset_skills" text="Beceriler" />
+    <string id="crm_iconset_troops" text="Birlikler" />
+    <string id="crm_iconset_trooptypes" text="Birlik türleri" />
+    <string id="crm_iconset_weapons" text="Silah özellikleri" />
+    <string id="crm_import" text="Panodan yapıştır" />
+    <string id="crm_import_failed" text="Panoda bir CITADEL: Radial Menu ayarı yok." />
+    <string id="crm_imported" text="Tekerlekler yapıştırıldı. Saklamak için Kaydet." />
+    <string id="crm_info" text="Senin taraf: {FRIENDS}   Düşman: {ENEMIES}" />
+    <string id="crm_key" text="Açma tuşu" />
+    <string id="crm_label" text="Yazı" />
+    <string id="crm_labels" text="Dilim yazıları" />
+    <string id="crm_max_wheels" text="En fazla 12 tekerlek olabilir." />
+    <string id="crm_message" text="Mesaj" />
+    <string id="crm_mode" text="Kullanım" />
+    <string id="crm_mode_hold" text="Basılı tut, bırakınca seç" />
+    <string id="crm_mode_toggle" text="Bas aç / bas kapat" />
+    <string id="crm_modifier" text="Ek tuş" />
+    <string id="crm_mounted" text="Yalnızca atlıyken" />
+    <string id="crm_name" text="Ad" />
+    <string id="crm_need_alive" text="Yuvarlak menü karakterin hayattayken açılır. Bunu düzenleyiciden değiştirebilirsin." />
+    <string id="crm_need_foot" text="Bu tekerlek yalnızca yayayken kullanılabilir." />
+    <string id="crm_need_mount" text="Bu tekerlek yalnızca atlıyken kullanılabilir." />
+    <string id="crm_need_other_wheel" text="Önce başka bir tekerlek oluştur." />
+    <string id="crm_new" text="Yeni" />
+    <string id="crm_no_command" text="Şu an emir verebileceğin birlik yok." />
+    <string id="crm_no_formation" text="Komutanda bu türden birlik yok." />
+    <string id="crm_no_keys" text="Henüz hiçbir tekerleğin tuşu yok" />
+    <string id="crm_no_wheel" text="Henüz tekerlek yok. Yeni'ye tıkla." />
+    <string id="crm_none" text="(yok)" />
+    <string id="crm_off" text="Kapalı" />
+    <string id="crm_on" text="Açık" />
+    <string id="crm_on_foot" text="Yalnızca yayayken" />
+    <string id="crm_opacity" text="Opaklık" />
+    <string id="crm_order" text="Emir" />
+    <string id="crm_order_advance" text="İlerle" />
+    <string id="crm_order_advance_10" text="On adım ilerle" />
+    <string id="crm_order_ai_off" text="Komutu geri al" />
+    <string id="crm_order_ai_on" text="Komutu devret" />
+    <string id="crm_order_charge" text="Hücum" />
+    <string id="crm_order_circle" text="Daire düzeni" />
+    <string id="crm_order_column" text="Kol düzeni" />
+    <string id="crm_order_deeper" text="Derinleş" />
+    <string id="crm_order_dismount" text="Attan in" />
+    <string id="crm_order_face_enemy" text="Düşmana dön" />
+    <string id="crm_order_fall_back" text="Geri çekil" />
+    <string id="crm_order_fall_back_10" text="On adım geri çekil" />
+    <string id="crm_order_fire_at_will" text="Serbest atış" />
+    <string id="crm_order_follow" text="Beni takip et" />
+    <string id="crm_order_hold" text="Burada tutun" />
+    <string id="crm_order_hold_fire" text="Ateşi kes" />
+    <string id="crm_order_line" text="Hat düzeni" />
+    <string id="crm_order_loose" text="Gevşek düzen" />
+    <string id="crm_order_mount" text="Ata bin" />
+    <string id="crm_order_move_here" text="Yanıma gel" />
+    <string id="crm_order_retreat" text="Geri çekilin (savaştan)" />
+    <string id="crm_order_scatter" text="Dağıl" />
+    <string id="crm_order_shield_wall" text="Kalkan duvarı" />
+    <string id="crm_order_skein" text="V düzeni" />
+    <string id="crm_order_square" text="Kare düzen" />
+    <string id="crm_order_target" text="Birlikler" />
+    <string id="crm_order_wider" text="Genişle" />
+    <string id="crm_paste" text="Yapıştır" />
+    <string id="crm_press" text="Tuşa bas..." />
+    <string id="crm_preview" text="Önizleme" />
+    <string id="crm_repeat" text="Tekrar" />
+    <string id="crm_reset" text="Varsayılana dön" />
+    <string id="crm_reset_confirm" text="Sıfırlamak için tekrar tıkla" />
+    <string id="crm_reset_done" text="Varsayılanlar yüklendi. Saklamak için Kaydet." />
+    <string id="crm_save" text="Kaydet" />
+    <string id="crm_scale" text="Tekerlek boyu" />
+    <string id="crm_show_help" text="Yardım satırı" />
+    <string id="crm_show_result" text="Sonucu göster" />
+    <string id="crm_show_title" text="Tekerlek başlığı" />
+    <string id="crm_slice" text="DİLİM" />
+    <string id="crm_slot_copied" text="Dilim kopyalandı." />
+    <string id="crm_slot_list" text="Dilimler" />
+    <string id="crm_slots" text="Dilim sayısı" />
+    <string id="crm_slow_off" text="Ağır çekim kapalı." />
+    <string id="crm_slow_on" text="Ağır çekim açık." />
+    <string id="crm_sounds" text="Sesler" />
+    <string id="crm_sp_only" text="Bu yalnızca tek oyunculuda çalışır." />
+    <string id="crm_start_message" text="Sohbette başlangıç mesajı" />
+    <string id="crm_tab_look" text="Görünüm ve ayarlar" />
+    <string id="crm_tab_wheels" text="Tekerlekler" />
+    <string id="crm_target" text="Açılacak tekerlek" />
+    <string id="crm_target_all" text="Tüm birlikler" />
+    <string id="crm_target_cavalry" text="Süvari" />
+    <string id="crm_target_heavy_cavalry" text="Ağır süvari" />
+    <string id="crm_target_heavy_infantry" text="Ağır piyade" />
+    <string id="crm_target_horse_archer" text="Atlı okçular" />
+    <string id="crm_target_infantry" text="Piyade" />
+    <string id="crm_target_light_cavalry" text="Hafif süvari" />
+    <string id="crm_target_ranged" text="Okçular" />
+    <string id="crm_target_skirmisher" text="Avcı erleri" />
+    <string id="crm_team" text="Takıma" />
+    <string id="crm_wait" text="Sonra bekle" />
+    <string id="crm_wheel" text="Tekerlek" />
+    <string id="crm_wheel_added" text="Yeni tekerlek eklendi. Açmak için bir tuş ver." />
+    <string id="crm_wheels" text="TEKERLEKLER" />
+  </strings>
+</base>

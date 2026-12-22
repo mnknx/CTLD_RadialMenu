@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base type="string">
+  <tags>
+    <tag language="English" />
+  </tags>
+  <strings>
+    <string id="crm_accent" text="Edge colour" />
+    <string id="crm_action" text="Action" />
+    <string id="crm_action_chat" text="Chat message" />
+    <string id="crm_action_console" text="Console command" />
+    <string id="crm_action_function" text="Game function" />
+    <string id="crm_action_keys" text="Press keys" />
+    <string id="crm_action_none" text="Nothing" />
+    <string id="crm_action_order" text="Order troops" />
+    <string id="crm_action_wheel" text="Open another wheel" />
+    <string id="crm_active" text="CITADEL: Radial Menu is active. {WHEELS}. {EDITOR} = editor." />
+    <string id="crm_add_step" text="Add step" />
+    <string id="crm_alive" text="Only while alive" />
+    <string id="crm_all" text="Everyone" />
+    <string id="crm_always" text="Always" />
+    <string id="crm_available" text="Usable" />
+    <string id="crm_back" text="Back" />
+    <string id="crm_cancel" text="Cancel" />
+    <string id="crm_capture_key" text="Press the key (hold Ctrl, Shift or Alt for a combination). Esc: cancel, Backspace: clear" />
+    <string id="crm_capture_step" text="Press a key or a combination (Ctrl, Shift, Alt + key). Esc: cancel, Backspace: clear" />
+    <string id="crm_channel" text="Send to" />
+    <string id="crm_clear" text="Clear" />
+    <string id="crm_clipboard_empty" text="The clipboard is empty." />
+    <string id="crm_close" text="Close" />
+    <string id="crm_command" text="Command" />
+    <string id="crm_conflict" text="{KEY} is used by both {A} and {B}." />
+    <string id="crm_console_hint" text="A developer console command, e.g. campaign.add_gold_to_hero 1000. Cheat commands need cheat mode." />
+    <string id="crm_console_unknown" text="Unknown console command: {NAME}" />
+    <string id="crm_copy" text="Copy" />
+    <string id="crm_default_icon" text="Icon colour" />
+    <string id="crm_delay" text="Action delay" />
+    <string id="crm_delete" text="Delete" />
+    <string id="crm_dim" text="Darken screen" />
+    <string id="crm_editor" text="the editor" />
+    <string id="crm_editor_key" text="Editor key" />
+    <string id="crm_enabled" text="Enabled" />
+    <string id="crm_export" text="Copy all to clipboard" />
+    <string id="crm_exported" text="All wheels copied to the clipboard. Share them as text." />
+    <string id="crm_fn_heal_mount" text="Heal your mount" />
+    <string id="crm_fn_heal_mount_hint" text="Singleplayer: fills your horse's health." />
+    <string id="crm_fn_heal_self" text="Heal yourself" />
+    <string id="crm_fn_heal_self_hint" text="Singleplayer: fills your health." />
+    <string id="crm_fn_heal_troops" text="Heal your troops" />
+    <string id="crm_fn_heal_troops_hint" text="Singleplayer: fills the health of everyone on your side." />
+    <string id="crm_fn_show_info" text="Battle info" />
+    <string id="crm_fn_show_info_hint" text="Shows how many troops each side has left." />
+    <string id="crm_fn_slow_motion" text="Slow motion on / off" />
+    <string id="crm_fn_slow_motion_hint" text="Singleplayer: slows the battle down to a third, select again to return." />
+    <string id="crm_function" text="Function" />
+    <string id="crm_help_hold" text="Release {KEY}: choose   Left click: open   Right click: back   {EDITOR}: edit" />
+    <string id="crm_help_toggle" text="Left click: choose   Right click: back   {KEY} / Esc: close   {EDITOR}: edit" />
+    <string id="crm_highlight" text="Highlight colour" />
+    <string id="crm_hold" text="Hold" />
+    <string id="crm_icon" text="Icon" />
+    <string id="crm_icon_color" text="Icon colour" />
+    <string id="crm_iconset_citadel" text="Citadel" />
+    <string id="crm_iconset_equipment" text="Equipment" />
+    <string id="crm_iconset_formations" text="Formations" />
+    <string id="crm_iconset_general" text="General" />
+    <string id="crm_iconset_items" text="Items" />
+    <string id="crm_iconset_mission" text="Mission" />
+    <string id="crm_iconset_orders" text="Orders" />
+    <string id="crm_iconset_skills" text="Skills" />
+    <string id="crm_iconset_troops" text="Troops" />
+    <string id="crm_iconset_trooptypes" text="Troop types" />
+    <string id="crm_iconset_weapons" text="Weapon traits" />
+    <string id="crm_import" text="Paste from clipboard" />
+    <string id="crm_import_failed" text="The clipboard does not hold a CITADEL: Radial Menu setup." />
+    <string id="crm_imported" text="Wheels pasted. Save to keep them." />
+    <string id="crm_info" text="Your side: {FRIENDS}   Enemies: {ENEMIES}" />
+    <string id="crm_key" text="Open key" />
+    <string id="crm_label" text="Label" />
+    <string id="crm_labels" text="Slice labels" />
+    <string id="crm_max_wheels" text="You can have at most 12 wheels." />
+    <string id="crm_message" text="Message" />
+    <string id="crm_mode" text="Mode" />
+    <string id="crm_mode_hold" text="Hold, release to choose" />
+    <string id="crm_mode_toggle" text="Press to open / close" />
+    <string id="crm_modifier" text="Modifier" />
+    <string id="crm_mounted" text="Mounted only" />
+    <string id="crm_name" text="Name" />
+    <string id="crm_need_alive" text="The radial menu opens while your character is alive. You can change this in the editor." />
+    <string id="crm_need_foot" text="This wheel can only be used on foot." />
+    <string id="crm_need_mount" text="This wheel can only be used while mounted." />
+    <string id="crm_need_other_wheel" text="Create another wheel first." />
+    <string id="crm_new" text="New" />
+    <string id="crm_no_command" text="You have no troops to command right now." />
+    <string id="crm_no_formation" text="No troops of that kind are under your command." />
+    <string id="crm_no_keys" text="No wheel has a key yet" />
+    <string id="crm_no_wheel" text="No wheel yet. Click New." />
+    <string id="crm_none" text="(none)" />
+    <string id="crm_off" text="Off" />
+    <string id="crm_on" text="On" />
+    <string id="crm_on_foot" text="On foot only" />
+    <string id="crm_opacity" text="Opacity" />
+    <string id="crm_order" text="Order" />
+    <string id="crm_order_advance" text="Advance" />
+    <string id="crm_order_advance_10" text="Advance ten paces" />
+    <string id="crm_order_ai_off" text="Take back command" />
+    <string id="crm_order_ai_on" text="Delegate command" />
+    <string id="crm_order_charge" text="Charge" />
+    <string id="crm_order_circle" text="Circle formation" />
+    <string id="crm_order_column" text="Column formation" />
+    <string id="crm_order_deeper" text="Form deeper" />
+    <string id="crm_order_dismount" text="Dismount" />
+    <string id="crm_order_face_enemy" text="Face the enemy" />
+    <string id="crm_order_fall_back" text="Fall back" />
+    <string id="crm_order_fall_back_10" text="Fall back ten paces" />
+    <string id="crm_order_fire_at_will" text="Fire at will" />
+    <string id="crm_order_follow" text="Follow me" />
+    <string id="crm_order_hold" text="Hold this position" />
+    <string id="crm_order_hold_fire" text="Hold fire" />
+    <string id="crm_order_line" text="Line formation" />
+    <string id="crm_order_loose" text="Loose formation" />
+    <string id="crm_order_mount" text="Mount" />
+    <string id="crm_order_move_here" text="Move to my position" />
+    <string id="crm_order_retreat" text="Retreat" />
+    <string id="crm_order_scatter" text="Scatter" />
+    <string id="crm_order_shield_wall" text="Shield wall" />
+    <string id="crm_order_skein" text="Skein formation" />
+    <string id="crm_order_square" text="Square formation" />
+    <string id="crm_order_target" text="Troops" />
+    <string id="crm_order_wider" text="Form wider" />
+    <string id="crm_paste" text="Paste" />
+    <string id="crm_press" text="Press..." />
+    <string id="crm_preview" text="Preview" />
+    <string id="crm_repeat" text="Repeat" />
+    <string id="crm_reset" text="Reset to defaults" />
+    <string id="crm_reset_confirm" text="Click again to reset" />
+    <string id="crm_reset_done" text="Defaults loaded. Save to keep them." />
+    <string id="crm_save" text="Save" />
+    <string id="crm_scale" text="Wheel size" />
+    <string id="crm_show_help" text="Help line" />
+    <string id="crm_show_result" text="Show result" />
+    <string id="crm_show_title" text="Wheel title" />
+    <string id="crm_slice" text="SLICE" />
+    <string id="crm_slot_copied" text="Slice copied." />
+    <string id="crm_slot_list" text="Slices" />
+    <string id="crm_slots" text="Slices" />
+    <string id="crm_slow_off" text="Slow motion off." />
+    <string id="crm_slow_on" text="Slow motion on." />
+    <string id="crm_sounds" text="Sounds" />
+    <string id="crm_sp_only" text="This only works in singleplayer." />
+    <string id="crm_start_message" text="Start message in chat" />
+    <string id="crm_tab_look" text="Appearance &amp; settings" />
+    <string id="crm_tab_wheels" text="Wheels" />
+    <string id="crm_target" text="Wheel to open" />
+    <string id="crm_target_all" text="All troops" />
+    <string id="crm_target_cavalry" text="Cavalry" />
+    <string id="crm_target_heavy_cavalry" text="Heavy cavalry" />
+    <string id="crm_target_heavy_infantry" text="Heavy infantry" />
+    <string id="crm_target_horse_archer" text="Horse archers" />
+    <string id="crm_target_infantry" text="Infantry" />
+    <string id="crm_target_light_cavalry" text="Light cavalry" />
+    <string id="crm_target_ranged" text="Archers" />
+    <string id="crm_target_skirmisher" text="Skirmishers" />
+    <string id="crm_team" text="Team" />
+    <string id="crm_wait" text="Then wait" />
+    <string id="crm_wheel" text="Wheel" />
+    <string id="crm_wheel_added" text="New wheel added. Give it a key to open it." />
+    <string id="crm_wheels" text="WHEELS" />
+  </strings>
+</base>

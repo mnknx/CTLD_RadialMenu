@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="CITADEL: Radial Menu" />
+  <Id value="CTLD_RadialMenu" />
+  <Version value="v1.0.0" />
+  <DefaultModule value="false" />
+  <ModuleCategory value="Singleplayer" />
+  <ModuleType value="Community" />
+  <Url value="" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="CTLD_RadialMenu" />
+      <DLLName value="CTLD_RadialMenu.dll" />
+      <SubModuleClassType value="CitadelRadialMenu.SubModule" />
+      <Tags />
+    </SubModule>
+  </SubModules>
+  <Xmls />
+</Module>

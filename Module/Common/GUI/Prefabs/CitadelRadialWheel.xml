@@ -1,0 +1,36 @@
+<Prefab>
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+      <Children>
+        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="@DimAlpha" />
+        <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="800" SuggestedHeight="40" HorizontalAlignment="Center" VerticalAlignment="Center" MarginBottom="@TitleOffset" Text="@TitleText" Brush="CRM.Wheel.Title" IsVisible="@ShowTitle" />
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@Size" SuggestedHeight="@Size" HorizontalAlignment="Center" VerticalAlignment="Center" AlphaFactor="@Opacity">
+          <Children>
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="@BgSprite" />
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DataSource="{Slots}">
+              <ItemTemplate>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+                  <Children>
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@HlW" SuggestedHeight="@HlH" MarginLeft="@HlX" MarginTop="@HlY" Sprite="@HlSprite" Color="@HighlightColor" IsVisible="@IsHighlighted" />
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@HlW" SuggestedHeight="@HlH" MarginLeft="@HlX" MarginTop="@HlY" Sprite="@HlSprite" Color="@HighlightColor" AlphaFactor="0.45" IsVisible="@IsSelected" />
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@IconSize" SuggestedHeight="@IconSize" MarginLeft="@IconX" MarginTop="@IconY" Sprite="@IconSprite" Color="@IconColor" AlphaFactor="@IconAlpha" IsVisible="@HasIcon" />
+                    <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@LabelW" SuggestedHeight="@LabelH" MarginLeft="@LabelX" MarginTop="@LabelY" Text="@Label" Brush="CRM.Wheel.Label" Brush.FontSize="14" IsVisible="@IsLabelSmall" />
+                    <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@LabelW" SuggestedHeight="@LabelH" MarginLeft="@LabelX" MarginTop="@LabelY" Text="@Label" Brush="CRM.Wheel.Label" Brush.FontSize="17" IsVisible="@IsLabelMedium" />
+                    <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@LabelW" SuggestedHeight="@LabelH" MarginLeft="@LabelX" MarginTop="@LabelY" Text="@Label" Brush="CRM.Wheel.Label" Brush.FontSize="21" IsVisible="@IsLabelLarge" />
+                  </Children>
+                </Widget>
+              </ItemTemplate>
+            </Widget>
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="@RingSprite" Color="@AccentColor" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@CenterSize" SuggestedHeight="@CenterSize" MarginLeft="@CenterPos" MarginTop="@CenterPos" Sprite="@CenterSprite" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@CenterSize" SuggestedHeight="@CenterSize" MarginLeft="@CenterPos" MarginTop="@CenterPos" Sprite="@CenterHlSprite" Color="@HighlightColor" IsVisible="@IsCenterHighlighted" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@CenterSize" SuggestedHeight="@CenterSize" MarginLeft="@CenterPos" MarginTop="@CenterPos" Sprite="@CenterRingSprite" Color="@AccentColor" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@CenterIconSize" SuggestedHeight="@CenterIconSize" MarginLeft="@CenterIconPos" MarginTop="@CenterIconPos" Sprite="@CenterIcon" />
+          </Children>
+        </Widget>
+        <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="800" SuggestedHeight="34" HorizontalAlignment="Center" VerticalAlignment="Center" MarginTop="@HoverOffset" Text="@HoverText" Brush="CRM.Wheel.Hover" />
+        <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="900" SuggestedHeight="24" HorizontalAlignment="Center" VerticalAlignment="Center" MarginTop="@HelpOffset" Text="@HelpText" Brush="CRM.Wheel.Help" IsVisible="@ShowHelp" />
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>
